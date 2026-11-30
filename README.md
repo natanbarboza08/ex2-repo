@@ -72,12 +72,3 @@ docker run --rm -p 8081:8081 cloudtech-biblioteca
 ```
 
 Sugestões de branches para novas alterações: `feature/cadastro`, `feature/testes`, `feature/docker`, `feature/pipeline-cicd`, `feature/monitoramento`. Faça commits reais durante a evolução do trabalho.
-
-## 7. Checklist de entrega
-
-- [ ] Executar `mvn clean verify`.
-- [ ] Testar cada endpoint no Thunder Client e guardar capturas.
-- [ ] Publicar o repositório com histórico de commits.
-- [ ] Conferir a execução do GitHub Actions.
-- [ ] Publicar a aplicação em ambiente web quando exigido.
-- [ ] Informar links reais e evidências no relatório.
